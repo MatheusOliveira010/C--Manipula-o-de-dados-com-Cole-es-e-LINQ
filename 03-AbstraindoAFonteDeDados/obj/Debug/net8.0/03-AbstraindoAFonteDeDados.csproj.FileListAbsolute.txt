@@ -1,0 +1,15 @@
+C:\Users\olive\Desktop\data-manipulation-with-csharp-main\03-AbstraindoAFonteDeDados\bin\Debug\net8.0\03-AbstraindoAFonteDeDados.exe
+C:\Users\olive\Desktop\data-manipulation-with-csharp-main\03-AbstraindoAFonteDeDados\bin\Debug\net8.0\musicas.csv
+C:\Users\olive\Desktop\data-manipulation-with-csharp-main\03-AbstraindoAFonteDeDados\bin\Debug\net8.0\03-AbstraindoAFonteDeDados.deps.json
+C:\Users\olive\Desktop\data-manipulation-with-csharp-main\03-AbstraindoAFonteDeDados\bin\Debug\net8.0\03-AbstraindoAFonteDeDados.runtimeconfig.json
+C:\Users\olive\Desktop\data-manipulation-with-csharp-main\03-AbstraindoAFonteDeDados\bin\Debug\net8.0\03-AbstraindoAFonteDeDados.dll
+C:\Users\olive\Desktop\data-manipulation-with-csharp-main\03-AbstraindoAFonteDeDados\bin\Debug\net8.0\03-AbstraindoAFonteDeDados.pdb
+C:\Users\olive\Desktop\data-manipulation-with-csharp-main\03-AbstraindoAFonteDeDados\obj\Debug\net8.0\03-AbstraindoAFonteDeDados.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\olive\Desktop\data-manipulation-with-csharp-main\03-AbstraindoAFonteDeDados\obj\Debug\net8.0\03-AbstraindoAFonteDeDados.AssemblyInfoInputs.cache
+C:\Users\olive\Desktop\data-manipulation-with-csharp-main\03-AbstraindoAFonteDeDados\obj\Debug\net8.0\03-AbstraindoAFonteDeDados.AssemblyInfo.cs
+C:\Users\olive\Desktop\data-manipulation-with-csharp-main\03-AbstraindoAFonteDeDados\obj\Debug\net8.0\03-AbstraindoAFonteDeDados.csproj.CoreCompileInputs.cache
+C:\Users\olive\Desktop\data-manipulation-with-csharp-main\03-AbstraindoAFonteDeDados\obj\Debug\net8.0\03-AbstraindoAFonteDeDados.dll
+C:\Users\olive\Desktop\data-manipulation-with-csharp-main\03-AbstraindoAFonteDeDados\obj\Debug\net8.0\refint\03-AbstraindoAFonteDeDados.dll
+C:\Users\olive\Desktop\data-manipulation-with-csharp-main\03-AbstraindoAFonteDeDados\obj\Debug\net8.0\03-AbstraindoAFonteDeDados.pdb
+C:\Users\olive\Desktop\data-manipulation-with-csharp-main\03-AbstraindoAFonteDeDados\obj\Debug\net8.0\03-AbstraindoAFonteDeDados.genruntimeconfig.cache
+C:\Users\olive\Desktop\data-manipulation-with-csharp-main\03-AbstraindoAFonteDeDados\obj\Debug\net8.0\ref\03-AbstraindoAFonteDeDados.dll

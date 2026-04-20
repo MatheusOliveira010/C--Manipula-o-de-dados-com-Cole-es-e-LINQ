@@ -1,0 +1,14 @@
+C:\Users\olive\Desktop\data-manipulation-with-csharp-main\01-IntroAColecoes\bin\Debug\net8.0\01-IntroAColecoes.exe
+C:\Users\olive\Desktop\data-manipulation-with-csharp-main\01-IntroAColecoes\bin\Debug\net8.0\01-IntroAColecoes.deps.json
+C:\Users\olive\Desktop\data-manipulation-with-csharp-main\01-IntroAColecoes\bin\Debug\net8.0\01-IntroAColecoes.runtimeconfig.json
+C:\Users\olive\Desktop\data-manipulation-with-csharp-main\01-IntroAColecoes\bin\Debug\net8.0\01-IntroAColecoes.dll
+C:\Users\olive\Desktop\data-manipulation-with-csharp-main\01-IntroAColecoes\bin\Debug\net8.0\01-IntroAColecoes.pdb
+C:\Users\olive\Desktop\data-manipulation-with-csharp-main\01-IntroAColecoes\obj\Debug\net8.0\01-IntroAColecoes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\olive\Desktop\data-manipulation-with-csharp-main\01-IntroAColecoes\obj\Debug\net8.0\01-IntroAColecoes.AssemblyInfoInputs.cache
+C:\Users\olive\Desktop\data-manipulation-with-csharp-main\01-IntroAColecoes\obj\Debug\net8.0\01-IntroAColecoes.AssemblyInfo.cs
+C:\Users\olive\Desktop\data-manipulation-with-csharp-main\01-IntroAColecoes\obj\Debug\net8.0\01-IntroAColecoes.csproj.CoreCompileInputs.cache
+C:\Users\olive\Desktop\data-manipulation-with-csharp-main\01-IntroAColecoes\obj\Debug\net8.0\01-IntroAColecoes.dll
+C:\Users\olive\Desktop\data-manipulation-with-csharp-main\01-IntroAColecoes\obj\Debug\net8.0\refint\01-IntroAColecoes.dll
+C:\Users\olive\Desktop\data-manipulation-with-csharp-main\01-IntroAColecoes\obj\Debug\net8.0\01-IntroAColecoes.pdb
+C:\Users\olive\Desktop\data-manipulation-with-csharp-main\01-IntroAColecoes\obj\Debug\net8.0\01-IntroAColecoes.genruntimeconfig.cache
+C:\Users\olive\Desktop\data-manipulation-with-csharp-main\01-IntroAColecoes\obj\Debug\net8.0\ref\01-IntroAColecoes.dll
